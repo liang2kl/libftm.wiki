@@ -1,7 +1,7 @@
 ## 相关资料
 
 1. `nl80211.h` 中所有相关参数：[nl80211整理](https://github.com/liang2kl/wifi_ftm/wiki/nl80211.h%E6%95%B4%E7%90%86)
-2. 相关参数的层级关系（完善中）：[attributes](https://github.com/liang2kl/wifi_ftm/wiki/Attribute-%E5%B1%82%E7%BA%A7%E5%85%B3%E7%B3%BB)
+2. 相关参数的层级关系（完善中）：[Attribute 层级关系](https://github.com/liang2kl/wifi_ftm/wiki/Attribute-%E5%B1%82%E7%BA%A7%E5%85%B3%E7%B3%BB)
 
 ## 初始化 Socket
 
