@@ -260,7 +260,7 @@ struct genlmsghdr *gnlh = nlmsg_data(nlmsg_hdr(msg));
 ```C
 struct nlattr *tb[NL80211_ATTR_MAX + 1];
 nla_parse(tb, NL80211_ATTR_MAX, genlmsg_attrdata(gnlh, 0),
-		  genlmsg_attrlen(gnlh, 0), NULL, NULL);
+          genlmsg_attrlen(gnlh, 0), NULL, NULL);
 ```
 
 >  此 netlink message 的命令通过 `gnlh->cmd` 访问，在这里我们需要判断其是否等于 `NL80211_CMD_PEER_MEASUREMENT_RESULT`。
