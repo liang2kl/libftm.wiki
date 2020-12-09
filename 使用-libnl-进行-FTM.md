@@ -308,7 +308,7 @@ struct nlattr *pmsr[NL80211_PMSR_ATTR_MAX + 1];
 
 ```C
 int err = nla_parse_nested(pmsr, NL80211_PMSR_ATTR_MAX,
-			       		   tb[NL80211_ATTR_PEER_MEASUREMENTS], NULL);
+			   tb[NL80211_ATTR_PEER_MEASUREMENTS], NULL);
 ```
 
 然后，定义 `nlattr` 指针 `peer`，调用 `nla_for_each_nested` 宏定义遍历所有 peer，并访问其下层 attribute。其中，使用  `nla_get_s64()` 等函数解析 attribute。
@@ -349,4 +349,3 @@ while (state)
 2. 以上述方法获得的测距结果与 responder 相关联，其 `NL80211_PMSR_FTM_RESP_ATTR_DIST_AVG`、`NL80211_PMSR_FTM_RESP_ATTR_DIST_VARIANCE` 等值是否为一个 burst 中所得所有结果的统计值？
 
 3. 目前没有通过 Linux 的 API 直接访问每一个 FTM 帧中各数据的方法。有没有可能通过修改 Linux 内核，获取 FTM 帧中的所有参数？
-
