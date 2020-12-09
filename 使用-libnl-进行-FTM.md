@@ -234,10 +234,10 @@ int (*)(struct nl_msg *, void *)
 定义变量 `err`，并设置几个处理异常或结束消息的回调函数，如 `error_handler` 等：
 
 ```C
-int err = 1;
-nl_cb_err(cb, NL_CB_CUSTOM, error_handler, &err);
-nl_cb_set(cb, NL_CB_FINISH, NL_CB_CUSTOM, finish_handler, &err);
-nl_cb_set(cb, NL_CB_ACK, NL_CB_CUSTOM, ack_handler, &err);
+int state = 1;
+nl_cb_err(cb, NL_CB_CUSTOM, error_handler, &state);
+nl_cb_set(cb, NL_CB_FINISH, NL_CB_CUSTOM, finish_handler, &state);
+nl_cb_set(cb, NL_CB_ACK, NL_CB_CUSTOM, ack_handler, &state);
 ```
 
 > 这几个回调函数的实现参考测试程序
@@ -245,11 +245,11 @@ nl_cb_set(cb, NL_CB_ACK, NL_CB_CUSTOM, ack_handler, &err);
 最后，调用 `nl_recvmsgs` 接收 netlink message，直到出现异常或通信结束：
 
 ```C
-while (err > 0)
+while (state > 0)
 	nl_recvmsgs(state->nl_sock, cb);
 ```
 
-至此，我们已经完成了 FTM 的配置与启动。在这里，我们暂时不需要设置处理测距结果的回调函数，因为我们先需要等待 FTM 测距进程启动，启动成功或失败后使得 `err <= 0` ，从而停止调用 `nl_recvmsgs()` 。若开启成功（`err` 等于 `0`)，接下来我们将设置处理测距结果的 callback。
+至此，我们已经完成了 FTM 的配置与启动。在这里，我们暂时不需要设置处理测距结果的回调函数，因为我们先需要等待 FTM 测距进程启动，启动成功或失败后使得 `err <= 0` ，从而停止调用 `nl_recvmsgs()` 。若开启成功（`err == 0`)，接下来我们将设置处理测距结果的 callback。
 
 
 
@@ -328,17 +328,16 @@ struct nl_cb *cb = nl_cb_alloc(NL_CB_DEFAULT);
 nl_socket_set_cb(state->nl_sock, cb);
 
 nl_cb_set(cb, NL_CB_SEQ_CHECK, NL_CB_CUSTOM, no_seq_check, NULL);
-nl_cb_set(cb, NL_CB_VALID, NL_CB_CUSTOM, handle_ftm_result, NULL);
+nl_cb_set(cb, NL_CB_VALID, NL_CB_CUSTOM, handle_ftm_result, &state);
 
-while (1)
+int state = 1;
+while (state)
     nl_recvmsgs(state->nl_sock, cb);
 ```
 
 其中，`nl_cb_set(cb, NL_CB_SEQ_CHECK, NL_CB_CUSTOM, no_seq_check, NULL);` 的作用是关闭 sequence checking。`no_seq_check` 函数直接返回 `NL_OK` 即可。
 
 > 在这里，我们不需要发送 `NL80211_CMD_PEER_MEASUREMENT_RESULT` 命令，只需要在回调函数里判断命令类型即可
->
-
 
 
 ## 目前问题
