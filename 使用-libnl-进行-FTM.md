@@ -109,7 +109,7 @@ genlmsg_put(msg, 0, NL_AUTO_SEQ, state.nl80211_id, 0, 0, NL80211_CMD_PEER_MEASUR
 
 1. 进入需要设置的参数所在的层级
 
-   >  若所需设置的参数在`enum nl80211_commands`中，则其为最高层级，跳过此步骤。
+   >  若所需设置的参数在`enum nl80211_attr`中，则其为最高层级，跳过此步骤。
 
    下面以 `nl80211_peer_measurement_peer_attrs` 中的 `NL80211_PMSR_ATTR_MAX_PEERS` 为例：
 
