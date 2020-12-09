@@ -172,7 +172,7 @@ signed long long devidx = if_nametoindex("wlp7s0");
 NLA_PUT_U32(msg, NL80211_ATTR_IFINDEX, devidx);
 ```
 
-其中 `wlp7s0` 处是网卡的名称（在 terminal 中输入 `iwconfig` 查询）。
+其中 `wlp7s0` 处是网卡接口的名称（在 terminal 中输入 `iwconfig` 查询）。
 
 > 如果 `devidx` 为 `0`，则不存在此设备，不可继续进行测距
 
