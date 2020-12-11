@@ -1,5 +1,4 @@
 ```C
-NL80211_CMD_PEER_MEASUREMENT_START	    //start a (set of) peer measurement(s)
 -> NL80211_ATTR_PEER_MEASUREMENTS		// attributes
    enum nl80211_peer_measurement_attrs
     - NL80211_PMSR_ATTR_MAX_PEERS
@@ -40,7 +39,5 @@ NL80211_CMD_PEER_MEASUREMENT_START	    //start a (set of) peer measurement(s)
 -> NL80211_ATTR_MAC
 -> NL80211_ATTR_TIMEOUT
 -> NL80211_ATTR_COOKIE
-   
-NL80211_CMD_PEER_MEASUREMENT_RESULT		// result notification
 ```
 （整理中）
