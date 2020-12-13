@@ -28,17 +28,20 @@
    >
    > `peer_count`：`ftm_peer_attr` 数组元素的个数，即 `n`
 
-## 设置处理结果的回调函数
+### 设置处理结果的回调函数
 
 1. 可以设置一个用于处理测距结果的回调函数。若不进行设置，则程序默认将接收到的参数打印。
+
 2. 回调函数类型为 `void (*)(struct ftm_results_wrap *)` 的回调函数，其实现参考 `ftm.c` 中的默认处理函数 `print_ftm_results()`。
 
 ## 开启 FTM
 
-调用 `ftm(struct ftm_config *config, void (*handler)(struct ftm_results_wrap *wrap), int attemps)`即可。
+1. 包含 `ftm.h` 头文件
 
-> `config`：上面创建的 `ftm_config` 实例
->
-> `handler`：回调函数，可为 `NULL`
->
-> `atttemps`：测距次数
+2. 调用 `ftm(struct ftm_config *config, void (*handler)(struct ftm_results_wrap *wrap), int attemps)`即可。
+
+   > `config`：上面创建的 `ftm_config` 实例
+   > 
+   > `handler`：回调函数，可为 `NULL`
+   > 
+   > `atttemps`：测距次数
