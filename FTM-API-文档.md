@@ -33,7 +33,7 @@
 
 1. 可以设置一个用于处理测距结果的回调函数。若不进行设置，则程序默认将接收到的参数打印。
 
-2. 回调函数类型为 `void (*)(struct ftm_results_wrap *)` 的回调函数，其实现参考 `ftm.c` 中的默认处理函数 `print_ftm_results()`。
+2. 回调函数类型为 `void (*)(struct ftm_results_wrap *)`，其实现参考 `ftm.c` 中的默认处理函数 `print_ftm_results()`。
 
 ### 开启 FTM
 
