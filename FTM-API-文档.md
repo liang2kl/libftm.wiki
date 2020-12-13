@@ -48,7 +48,7 @@
    > `atttemps`：测距次数
 
 ## 其他
-环境配置：参见[环境配置与编译运行](https://github.com/liang2kl/wifi-ftm/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E4%B8%8E%E7%BC%96%E8%AF%91%E8%BF%90%E8%A1%8C)
+环境配置：参见[环境配置](https://github.com/liang2kl/wifi-ftm/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
 编译：
 
