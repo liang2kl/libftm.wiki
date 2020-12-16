@@ -1,4 +1,7 @@
 ## API 调用方法
+
+详尽文档参见 `ftm.h` 与 `types.h`。
+
 ### 配置 FTM 请求
 
 #### 创建 `ftm_peer_attr` 数组
