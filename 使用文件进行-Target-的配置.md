@@ -14,4 +14,4 @@ gcc -g main.c config.c ftm.c types.c -I /usr/include/libnl3 -lnl-3 -lnl-genl-3 -
 sudo ./ftm.out <config_file_path> <interface_name> <attemps>
 ```
 
-其中 `config_file_path` 为配置文件的相对或绝对路径，`interface_name` 为网卡接口名称，`attemps` 为进行测距的次数
+其中 `<config_file_path>` 为配置文件的相对或绝对路径，`<interface_name>` 为网卡接口名称，`<attemps>` 为进行测距的次数
