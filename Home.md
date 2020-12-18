@@ -5,6 +5,7 @@
 使用文档：[FTM API 调用](https://github.com/liang2kl/wifi-ftm/wiki/FTM-API-%E6%96%87%E6%A1%A3)
 
 其他分支：[配置文件](https://github.com/liang2kl/wifi-ftm/tree/File)
+- 文档：[使用文件进行 Target 的配置](https://github.com/liang2kl/wifi-ftm/wiki/%E4%BD%BF%E7%94%A8%E6%96%87%E4%BB%B6%E8%BF%9B%E8%A1%8C-Target-%E7%9A%84%E9%85%8D%E7%BD%AE)
 
 ## 其他
 
