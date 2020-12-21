@@ -38,7 +38,9 @@
 
 ## 编译与运行（示例）
 
-首先进行[环境配置](https://github.com/liang2kl/wifi-ftm/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)。
+> 以下说明不适用于 `main` 分支。对于 `main` 分支，参见 [编译、安装与运行](https://github.com/liang2kl/wifi-ftm/wiki/%E7%BC%96%E8%AF%91%E3%80%81%E5%AE%89%E8%A3%85%E4%B8%8E%E8%BF%90%E8%A1%8C)。
+
+首先进行 [环境配置](https://github.com/liang2kl/wifi-ftm/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)。
 
 若不使用配置文件接口（参见 [demo 分支](https://github.com/liang2kl/wifi-ftm/tree/demo)）：
 
@@ -50,7 +52,7 @@ gcc -g main.c ftm.c types.c -I /usr/include/libnl3 -lnl-3 -lnl-genl-3 -o ftm.out
 sudo ./ftm.out
 ```
 
-若使用配置文件接口：
+若使用配置文件接口（参见 [config-file-demo 分支](https://github.com/liang2kl/wifi-ftm/tree/config-file-demo)）：
 
 ```
 gcc -g main.c config.c ftm.c types.c -I /usr/include/libnl3 -lnl-3 -lnl-genl-3 -o ftm.out
