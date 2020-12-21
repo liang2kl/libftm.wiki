@@ -1,5 +1,12 @@
 ## 关于本程序
 
+### 分支
+
+目前有三个分支：
+1. [`main`](https://github.com/liang2kl/wifi-ftm/tree/main)：主分支，封装程度较高，对调用 `Netlink` 的 API 作了模块化处理
+2. [`config-file-demo`](https://github.com/liang2kl/wifi-ftm/tree/config-file-demo)：演示如何调用解析配置文件的 API
+3. [`demo`](https://github.com/liang2kl/wifi-ftm/tree/demo)：演示如何调用更低级的 API
+
 ### 准备
 
 环境配置：[环境配置](https://github.com/liang2kl/wifi-ftm/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
