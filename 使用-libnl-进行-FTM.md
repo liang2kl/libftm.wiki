@@ -338,14 +338,3 @@ while (state)
 其中，`nl_cb_set(cb, NL_CB_SEQ_CHECK, NL_CB_CUSTOM, no_seq_check, NULL);` 的作用是关闭 sequence checking。`no_seq_check` 函数直接返回 `NL_OK` 即可。
 
 > 在这里，我们不需要发送 `NL80211_CMD_PEER_MEASUREMENT_RESULT` 命令，只需要在回调函数里判断命令类型即可
-
-
-## 目前问题
-
-1. 配置 FTM 时，不需要逐一设置所有 attribute，那么哪些参数是必须提供，否则无法进行测距的？
-
-   - 参考 `nl80211.h` 中对每个枚举变量的说明，看是否为 optional
-
-2. 以上述方法获得的测距结果与 responder 相关联，其 `NL80211_PMSR_FTM_RESP_ATTR_DIST_AVG`、`NL80211_PMSR_FTM_RESP_ATTR_DIST_VARIANCE` 等值是否为一个 burst 中所得所有结果的统计值？
-
-3. 目前没有通过 Linux 的 API 直接访问每一个 FTM 帧中各数据的方法。有没有可能通过修改 Linux 内核，获取 FTM 帧中的所有参数？
