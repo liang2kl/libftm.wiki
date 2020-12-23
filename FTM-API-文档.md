@@ -34,7 +34,7 @@
 
 ## 编译与运行
 
-作为 initator，编译需要链接的文件：`main.c`、所有 `initiator_xx.c`、`nl.c`，以及其他自行创建的源文件（如`initiator.c`）。
+作为 initiator，编译需要链接的文件：所有 `initiator_xx.c`、`nl.c`，以及其他自行创建的源文件（如 `initiator.c`、`main.c`）。
 
 编译的其他参数：`-I /usr/include/libnl3 -lnl-3 -lnl-genl-3`
 
