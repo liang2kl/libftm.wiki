@@ -8,7 +8,7 @@
 
 1. 根据所需测量的目标的个数 `n`，调用 `n` 次 `alloc_ftm_peer()` 新建 `n` 个 `ftm_peer_attr` 实例，每个实例对应一个目标的各项参数。
 
-2. 调用 `FTM_PEER_SET_ATTR(attr, attr_name, value)` 宏定义设置每个目标对应的参数。
+2. 调用 `FTM_PEER_SET_ATTR(attr, attr_name, value)` 宏定义设置每个目标对应的参数（MAC 地址使用 `FTM_PEER_SET_ATTR_ADDR(attr, addr)` 设置）。
 
 3. 创建包含上述 `n` 个 `ftm_peer_attr` 实例的数组。
 
