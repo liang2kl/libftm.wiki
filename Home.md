@@ -7,7 +7,7 @@
 2. [`config-file-demo`](https://github.com/liang2kl/wifi-ftm/tree/config-file-demo)：演示如何调用解析配置文件的 API
 3. [`demo`](https://github.com/liang2kl/wifi-ftm/tree/demo)：演示如何调用更低级的 API
 
-### 修改
+### 程序的修改
 
 API 调用文档：[FTM API 调用](https://github.com/liang2kl/wifi-ftm/wiki/FTM-API-%E6%96%87%E6%A1%A3)
 
