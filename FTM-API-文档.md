@@ -14,7 +14,7 @@
 
 #### 新建 `ftm_config` 实例
 
-调用 `alloc_ftm_config(const char *interface_name, struct ftm_peer_attr **peers, int peer_count)` 创建 `ftm_config` 实例。
+调用 `alloc_ftm_config()` 创建 `ftm_config` 实例。
 
 ### 配置 FTM 请求 - 方法二
 
